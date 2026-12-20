@@ -22,7 +22,7 @@ env/
 
 # Data — never commit raw or processed data to git
 data/raw/
-data/processed/
+data/processed*/
 data/external/
 data/live/
 
